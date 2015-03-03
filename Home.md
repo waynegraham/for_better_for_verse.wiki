@@ -21,20 +21,57 @@ Open the directory that has the copy of the files from GitHub (e.g. Desktop/for_
 
 Open this file in oXygen and edit this template for the new poem.
 
+### Existing Poem
+Open the file you wish to edit in oXygen and make the necessary changes.
 
-When you are satisfied this is sufficiently encoded, open the GitHub client. In the middle panel, you will see "Uncommitted changes" and on the right, what actually changed in the file. 
+## Committing Changes
 
--- image
-
-Add a brief summary (e.g. Fixed missing foot tag) in the **Summary** and provide a more detailed explanation should you choose. When you're satisfied, click on the "Commit to master" button. It's a good practice to commit each of these poems individually.
-
-
-Open the file you wish to edit in oXygen. When you are satisfied this is sufficiently encoded, open the GitHub client. In the middle panel, you will see "Uncommitted changes" and on the right, what actually changed in the file. 
+When you are satisfied your poem is sufficiently encoded, open the GitHub client. In the middle panel, you will see "Uncommitted changes" and on the right, what actually changed in the file. 
 
 -- image
 
 Add a brief summary (e.g. Fixed missing foot tag) in the **Summary** and provide a more detailed explanation should you choose. When you're satisfied, click on the "Commit to master" button. It's a good practice to commit each of these poems individually.
 
 ## "Pushing" to GitHub
+
+You can make as many local commits as you like, but until you click on the **Sync** button in the GitHub client, these files will not go to the server. It is a good practice to click on this button a lot (even if you haven't made changes).
+
+## Quandu Bridge
+
+After the files are at GitHub (you can verify by finding it at https://github.com/waynegraham/for_better_for_verse/tree/master/poems), you need to tell the servers to pull these updates.
+
+* Log on to the Quandu Bridge application
+* Click on the project (prosody)
+* Click on the "Production" tab
+--image
+* Click on "deploy:update_poems"
+* When finished, the status on the page will change to "complete"
+
+-- image
+
+## Wordpress (for new poems)
+* Log on to Wordpress and add a new post. 
+* Add the poem's title
+* Add an "**application**" custom field with a value of
+
+    http://prosody.lib.virginia.edu:8080/prosody/exercise.jsp?poem=poem file name.xml
+
+* Add another field for "**author**" with the Author's name as you want it displayed in the navigation panel.
+* Click the **Preview** button to test everything out.
+
+After this works, you can click the categories to make sure everything displays where it should.
+
+### Things that can go wrong:
+
+You'll see a scary web page if something has gone wrong. Some things to check:
+
+* The file name in the application is correct (spaces, capitalization, and has '.xml' at the end).
+* The TEI file has an error.
+
+## Publishing
+
+Until you click on the **Publish** button, only those who are authorized by Wordpress will see the poems. You can also "unpublish" a poem by setting the visibility to "Private" in the publish settings.
+
+-- image
 
 
