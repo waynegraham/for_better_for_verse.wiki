@@ -15,13 +15,15 @@ Go to https://github.com/waynegraham/for_better_for_verse and on the right-hand 
 
 Always start by clicking the Sync button in the GitHub client.
 
+![](http://i.imgur.com/JTWfrCd.png)
+
 ### New Poem
 
-Open the directory that has the copy of the files from GitHub (e.g. Desktop/for_better_for_verse/poems) and make a copy of a poem. Rename the poem file in the format
+Open the directory that has the copy of the files from GitHub (e.g. `Desktop\for_better_for_verse\poems`) and make a copy of a poem. Rename the poem file in the format:
 
     LastName - Title.xml
 
-Open this file in oXygen and edit this template for the new poem.
+Open this file in oXygen and edit with the new poem.
 
 ### Existing Poem
 Open the file you wish to edit in oXygen and make the necessary changes.
