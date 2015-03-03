@@ -80,4 +80,4 @@ You'll see a scary web page if something has gone wrong. Some things to check:
 
 Until you click on the **Publish** button, only those who are authorized by Wordpress will see the poems. You can also "unpublish" a poem by setting the visibility to "Private" in the publish settings.
 
--- image
+![](http://i.imgur.com/9XqEaou.png)
