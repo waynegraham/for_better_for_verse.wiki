@@ -59,7 +59,9 @@ After the files are at GitHub (you can verify by finding it at https://github.co
     http://prosody.lib.virginia.edu:8080/prosody/exercise.jsp?poem=poem file name.xml
 
 * Add another field for "**author**" with the Author's name as you want it displayed in the navigation panel.
+![](http://i.imgur.com/LvMe7JI.png)
 * Click the **Preview** button to test everything out.
+![](http://i.imgur.com/SMxVk5V.png)
 
 After this works, you can click the categories to make sure everything displays where it should.
 
@@ -70,6 +72,7 @@ You'll see a scary web page if something has gone wrong. Some things to check:
 * The file name in the application is correct (spaces, capitalization, and has '.xml' at the end).
 * The domain name is incorrect (e.g. http://staging.prosody.lib.virginia.edu vs http://prosody.lib.virginia.edu). It should always be **http://prosody.lib.virginia.edu**
 * The TEI file has an error.
+* Try looking at the generated **application** page (e.g. http://staging.prosody.lib.virginia.edu:8080/prosody/exercise.jsp?poem=Tennyson - Enoch Arden.xml).
 
 ## Publishing
 
