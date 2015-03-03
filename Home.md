@@ -58,7 +58,7 @@ After the files are at GitHub (you can verify by finding it at https://github.co
 * Add the poem's title
 * Add an "**application**" custom field with a value of
 
-    http://prosody.lib.virginia.edu:8080/prosody/exercise.jsp?poem=poem file name.xml
+    http://prosody.lib.virginia.edu:8080/prosody/exercise.jsp?poem=poem_file_name.xml
 
 * Add another field for "**author**" with the Author's name as you want it displayed in the navigation panel.
 ![](http://i.imgur.com/LvMe7JI.png)
