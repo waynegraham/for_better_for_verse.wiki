@@ -42,7 +42,7 @@ You can make as many local commits as you like, but until you click on the **Syn
 
 ## Quandu Bridge
 
-After the files are at GitHub (you can verify by finding it at https://github.com/waynegraham/for_better_for_verse/tree/master/poems), you need to tell the servers to pull these updates.
+After the files are at GitHub (you can verify by finding it at https://github.com/waynegraham/for_better_for_verse/tree/master/poems), you need to tell the servers to **pull** these updates.
 
 * Log on to the Quandu Bridge application
 * Click on the project (prosody)
