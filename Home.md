@@ -66,6 +66,7 @@ After this works, you can click the categories to make sure everything displays 
 You'll see a scary web page if something has gone wrong. Some things to check:
 
 * The file name in the application is correct (spaces, capitalization, and has '.xml' at the end).
+* The domain name is incorrect (e.g. http://staging.prosody.lib.virginia.edu vs http://prosody.lib.virginia.edu). It should always be **http://prosody.lib.virginia.edu**
 * The TEI file has an error.
 
 ## Publishing
