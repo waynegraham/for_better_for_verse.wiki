@@ -9,6 +9,8 @@
 
 Go to https://github.com/waynegraham/for_better_for_verse and on the right-hand side of the screen, click the "Clone in Desktop" button. This will launch the GitHub client and ask you where you want to clone the project.
 
+![](http://i.imgur.com/bXJQRNJ.png)
+
 ## Workflow
 
 Always start by clicking the Sync button in the GitHub client.
@@ -28,7 +30,7 @@ Open the file you wish to edit in oXygen and make the necessary changes.
 
 When you are satisfied your poem is sufficiently encoded, open the GitHub client. In the middle panel, you will see "Uncommitted changes" and on the right, what actually changed in the file. 
 
--- image
+![](http://i.imgur.com/kvPlV5c.png)
 
 Add a brief summary (e.g. Fixed missing foot tag) in the **Summary** and provide a more detailed explanation should you choose. When you're satisfied, click on the "Commit to master" button. It's a good practice to commit each of these poems individually.
 
@@ -43,11 +45,11 @@ After the files are at GitHub (you can verify by finding it at https://github.co
 * Log on to the Quandu Bridge application
 * Click on the project (prosody)
 * Click on the "Production" tab
---image
+![](http://i.imgur.com/qNEFYfy.png)
 * Click on "deploy:update_poems"
 * When finished, the status on the page will change to "complete"
 
--- image
+![](http://i.imgur.com/cI5aBLj.png)
 
 ## Wordpress (for new poems)
 * Log on to Wordpress and add a new post. 
@@ -74,5 +76,3 @@ You'll see a scary web page if something has gone wrong. Some things to check:
 Until you click on the **Publish** button, only those who are authorized by Wordpress will see the poems. You can also "unpublish" a poem by setting the visibility to "Private" in the publish settings.
 
 -- image
-
-
