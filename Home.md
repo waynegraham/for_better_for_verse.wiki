@@ -2,7 +2,7 @@
 
 ## Setup
 
-* Install the GitHub client for your particular operating system ([Windows](https://windows.github.com/) [OS X](https://mac.github.com/)) - for revision control.
+* Install the GitHub client for your particular operating system ([Windows](https://windows.github.com/) or [OS X](https://mac.github.com/)) - for revision control.
 * Install [oXygen](http://www.oxygenxml.com/) - for editing TEI.
 
 ### Getting the Files (first time only)
