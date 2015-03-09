@@ -19,6 +19,8 @@ Always start by clicking the Sync button in the GitHub client.
 
 ### New Poem
 
+You may of course start from scratch to enter all the TEI code, verse text, and everything.  But the following shortcut has been found attractive by those who have gone before you.
+
 Open the directory that has the copy of the files from GitHub (e.g. `Desktop\for_better_for_verse\poems`) and make a copy of a poem. Rename the poem file in the format:
 
     LastName - Title.xml
@@ -69,7 +71,7 @@ After this works, you can click the categories to make sure everything displays 
 
 ### Things that can go wrong:
 
-You'll see a scary web page if something has gone wrong. Some things to check:
+You'll see a scary web page in the application box (where the poem text should have appeared) if something has gone wrong. Some things to check:
 
 * The file name in the application is correct (spaces, capitalization, and has '.xml' at the end).
 * The domain name is incorrect (e.g. http://staging.prosody.lib.virginia.edu vs http://prosody.lib.virginia.edu). It should always be **http://prosody.lib.virginia.edu**
